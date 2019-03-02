@@ -27,14 +27,15 @@ I do make mistakes, and I want to improve and learn from them, so please help me
 In addition, I'm a sucker for encouragement, so if I do something good, help me continue to do it by pointing it out (and what effect it had on you). I will try to do the same thing for you.
 
 General expectation - As an individual at Tele2, the expectation is that you are **engaged** in:
-    *   Maximizing value for Tele2 and our Customers
-    *   Developing your team (and the org)
-    *   Developing individuals (yourself, and if possible others)
+
+* Maximizing value for Tele2 and our Customers
+* Developing your team (and the org)
+* Developing individuals (yourself, and if possible others)
 
 
 ## Things I believe in
 
-We are not here to only build systems, we are here to help our users excel at what they are doing and thereby create positive experiences for our end customers.
+**We are not here to only build systems, we are here to help our users excel at what they are doing and thereby create positive experiences for our end customers.**
 
 [[https://github.com/JohanHanssonPub/ManagerReadMe/blob/master/img/mario-water.png|alt=Mario]]
 
@@ -81,8 +82,8 @@ To do be able to do this I believe that:
 
 ## Your Personal growth, and how I can help
 
-Assumption 1: Since you are here, you are already great at you job 
-Assumption 2: I'm not good at your job
+* Assumption 1: Since you are here, you are already great at you job 
+* Assumption 2: I'm not good at your job
 
 Your career is yours. You know best how you'd like to grow and in what areas. But I want to help out uncovering and clarifying it if it's ok with you.
 
